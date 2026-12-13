@@ -61,16 +61,3 @@
 <br><a href="https://leetcode.com/miguelacaceresrios/"><img src="https://leetcard.jacoblin.cool/miguelacaceresrios?theme=dark&font=Nunito" width="100%" alt="LeetCode Stats"></a></div></td></tr></table> 
 
 ---
-
-<table align="center" width="125%"> <tr valign="middle"> <td align="left">
-<h1>Experiencia</h1>
-       
-Isometrical · Fundador y Desarrollador (2018 — hoy)
-Estudio propio con dos frentes: un sello indie que lleva videojuegos simples a comunidades, y una unidad de software que desarrolla aplicaciones web y de escritorio a la medida para negocios. Dirijo cada proyecto de punta a punta —diseño, backend, arquitectura y entrega— con C#/.NET y buenas prácticas de ingeniería.
-
-Freelance · Desarrollador de Software independiente
-Software a la medida y proyectos de seguridad informática para clientes externos, con control de versiones, documentación y revisión de código en cada entrega.
-</table> </tr> </td>
-
---- 
-
